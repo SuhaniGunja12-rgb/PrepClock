@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepClock - Study Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+<header>
+  <h2>PrepClock</h2>
+  <p>Study Smart. Build Your Streak.</p>
+
+  <div class="header-buttons">
+    <button id="themeToggleBtn" type="button">🌙 Dark Mode</button>
+    <button id="logoutBtn" type="button">Logout</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="card">
+    <h1>Welcome to PrepClock!</h1>
+    <p id="userName">Loading...</p>
+
+    <h2>My Daily Goal</h2>
+    <label for="dailyGoal">Select your daily study goal</label>
+    <select id="dailyGoal">
+      <option value="1">1 Hour</option>
+      <option value="2">2 Hours</option>
+      <option value="3">3 Hours</option>
+      <option value="4">4 Hours</option>
+      <option value="5">5 Hours</option>
+      <option value="6">6 Hours</option>
+      <option value="7">7 Hours</option>
+      <option value="8">8 Hours</option>
+      <option value="10">10 Hours</option>
+    </select>
+
+    <h2>My Streak</h2>
+    <h1 id="myStreak">🔥 0 Days</h1>
+    <p id="dailyPercentage">Today's completion: 0%</p>
+    <div class="progress-container">
+  <div id="dailyProgressBar" class="progress-bar"></div>
+</div>
+    <p id="progressMessage"></p>
+  </section>
+
+  <section class="card">
+    <h2>My Subjects</h2>
+
+    <form id="subjectForm">
+      <label for="subjectName">Subject Name</label>
+      <input type="text" id="subjectName" placeholder="Example: Java" required>
+
+      <label for="subjectTarget">Daily Target (hours)</label>
+      <input type="number" id="subjectTarget" min="0.5" max="24" step="0.5" required>
+
+      <button type="submit">Add Subject</button>
+    </form>
+
+    <div id="subjectsList"></div>
+  </section>
+
+  <section class="card">
+    <h2>Study Timer</h2>
+
+    <label for="timerSubject">Select Subject</label>
+    <select id="timerSubject">
+      <option value="">Select a subject</option>
+    </select>
+
+    <h1 id="timerDisplay">00:00:00</h1>
+
+    <button id="startTimerBtn" type="button">Start</button>
+    <button id="pauseTimerBtn" type="button">Pause</button>
+    <button id="finishTimerBtn" type="button">Finish & Save</button>
+
+    <p id="timerMessage"></p>
+  </section>
+
+  <section class="card">
+    <h2>Today's Study Report</h2>
+    <div id="subjectReport"></div>
+
+    <h2>Total Study Time</h2>
+    <h1 id="totalStudyTime">0 Hours</h1>
+  </section>
+
+
+<!-- Study History -->
+<section class="history-section">
+  <h2>Study History</h2>
+
+  <label for="historyDate">Select Date:</label>
+  <input type="date" id="historyDate">
+
+  <div id="historyDetails">
+    <p>Select a date to view your study history.</p>
+  </div>
+</section>
+
+</main>
+<script src="theme.js"></script>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

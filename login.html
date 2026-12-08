@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepClock - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>PrepClock</h2>
+    <p>Set Goals. Build Streaks. Grow Together.</p>
+    <button id="themeToggleBtn" type="button">
+  🌙 Dark Mode
+</button>
+  </header>
+
+  <main>
+    <section class="card signup-card">
+      <h1>Welcome Back!</h1>
+      <p>Login to continue your journey.</p>
+
+      <form id="loginForm">
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        >
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        >
+
+        <button type="submit">Login</button>
+
+        <p id="message" aria-live="polite"></p>
+      </form>
+
+     <a href="forgot-password.html">Forgot Password?</a>
+
+      <p class="login-link">
+        Don't have an account?
+        <a href="signup.html">Sign Up</a>
+      </p>
+    </section>
+  </main>
+<script src="theme.js"></script>
+  <script type="module" src="login.js"></script>
+</body>
+</html>

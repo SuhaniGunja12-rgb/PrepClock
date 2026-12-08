@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepClock - Friends</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>PrepClock</h2>
+    <p>Set Goals. Build Streaks. Grow Together.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>My Friends</h1>
+      <p>Connect with friends and grow together!</p>
+
+      <h2>My Friend Code</h2>
+<p>Share this code with your friends:</p>
+<h3 id="myFriendCode">Generating code...</h3>
+<button id="copyCodeBtn" type="button">Copy Friend Code</button>
+<hr>
+
+      <h2>Find a Friend</h2>
+
+      <form id="searchForm">
+        <label for="friendEmail">Friend code</label>
+        <input
+          type="text"
+          id="friendEmail"
+          placeholder="Enter friend's code"
+          required
+        >
+
+        <button type="submit">Send Friend Request</button>
+      </form>
+
+      <p id="searchMessage" aria-live="polite"></p>
+
+      <hr>
+
+      <h2>Received Requests</h2>
+      <div id="receivedRequests">
+        Loading requests...
+      </div>
+
+      <hr>
+
+      <h2>Sent Requests</h2>
+      <div id="sentRequests">
+        Loading sent requests...
+      </div>
+
+      <hr>
+
+      <h2>My Friends</h2>
+      <div id="friendsList">
+        Loading friends...
+      </div>
+
+      <p>
+        <a href="dashboard.html">← Back to Dashboard</a>
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="friends.js"></script>
+</body>
+</html>
